@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="16" viewBox="0 0 600 16">
+  <title>Gold divider</title>
+  <line x1="20" y1="8" x2="580" y2="8" stroke="#E0AF68" stroke-width="1" opacity="0.6"/>
+  <polygon points="300,2 306,8 300,14 294,8" fill="#E0AF68"/>
+</svg>

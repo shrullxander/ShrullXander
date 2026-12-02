@@ -13,7 +13,13 @@
 ## 🎮 What I Build
 
 <p align="center">
-  <img src="stickman-pointing.svg" alt="Stickman pointing at my favourite builds" width="360" />
+  <img src="moai-pixel.svg" alt="Pixel moai guarding my favourite builds" width="360" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&size=20&color=E0AF68&center=true&vCenter=true&width=600&lines=My+best+builds%2C+hand-picked;Free+games+%26+tools+for+everyone;Something+new%2C+every+day" alt="Typing" />
+  </a>
 </p>
 
 Games and tools anyone can use and play — no install, no gatekeeping. Every repo is updated daily.
@@ -28,12 +34,20 @@ Games and tools anyone can use and play — no install, no gatekeeping. Every re
 
 More tools — all offline, no account, no cloud: [Airdrop Potential Tracker](https://github.com/shrullxander/airdrop-potential-tracker) · [Password Generator](https://github.com/shrullxander/password-generator) · [QR Code Generator](https://github.com/shrullxander/qr-code-generator) · [JSON Formatter](https://github.com/shrullxander/json-formatter) · [CSV to JSON](https://github.com/shrullxander/csv-to-json-converter) · [File Organizer](https://github.com/shrullxander/file-organizer) · [Duplicate Finder](https://github.com/shrullxander/duplicate-file-finder) · [Image Resizer](https://github.com/shrullxander/image-resizer) · [PDF Toolkit](https://github.com/shrullxander/pdf-toolkit) · [Unit Converter](https://github.com/shrullxander/unit-converter) · [Hash Checker](https://github.com/shrullxander/hash-checker) · [Expense Tracker](https://github.com/shrullxander/expense-tracker) · [Pomodoro Timer](https://github.com/shrullxander/pomodoro-timer).
 
+<p align="center">
+  <img src="divider-gold.svg" alt="" width="480" />
+</p>
+
 ## 👤 About Me
 
 - 🎮 I port games to the web so anyone can play them in a browser.
 - 🛠️ I build practical tools — downloaders, trading bots, web3 safety checkers — and share them openly.
 - ⛓️ Deep in web3: airdrops, on-chain activity, and keeping wallets safe.
 - 🌱 Right now: growing the web-games collection to 100 games, one batch at a time.
+
+<p align="center">
+  <img src="divider-gold.svg" alt="" width="480" />
+</p>
 
 ## 💻 Tech Stack
 
@@ -46,6 +60,10 @@ More tools — all offline, no account, no cloud: [Airdrop Potential Tracker](ht
 [![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=fff)](#)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
 [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
+
+<p align="center">
+  <img src="divider-gold.svg" alt="" width="480" />
+</p>
 
 ## 📊 GitHub Stats
 
