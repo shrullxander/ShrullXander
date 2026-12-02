@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150">
+  <title>Stickman pointing at my favourite builds</title>
+  <!-- stickman -->
+  <g stroke="#7AA2F7" stroke-width="4" stroke-linecap="round" fill="none">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="1.1s" repeatCount="indefinite"/>
+      <circle cx="70" cy="30" r="15"/>
+      <circle cx="64" cy="26" r="1.8" fill="#7AA2F7" stroke="none"/>
+      <circle cx="76" cy="26" r="1.8" fill="#7AA2F7" stroke="none"/>
+      <path d="M64 32 q6 5 12 0"/>
+      <line x1="70" y1="45" x2="70" y2="86"/>
+      <line x1="70" y1="86" x2="52" y2="118"/>
+      <line x1="70" y1="86" x2="88" y2="118"/>
+      <line x1="70" y1="56" x2="48" y2="76"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-5 70 56; 6 70 56; -5 70 56" dur="1.1s" repeatCount="indefinite"/>
+        <line x1="70" y1="56" x2="112" y2="92"/>
+      </g>
+    </g>
+  </g>
+  <!-- pointing arrow -->
+  <g stroke="#9ECE6A" stroke-width="4" stroke-linecap="round" fill="none">
+    <line x1="120" y1="98" x2="152" y2="118">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.1s" repeatCount="indefinite"/>
+    </line>
+    <path d="M152 118 L136 112 L144 104 Z" fill="#9ECE6A" stroke="none">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.1s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <!-- speech bubble -->
+  <g>
+    <polygon points="178,40 158,56 184,50" fill="#1A1B26"/>
+    <rect x="180" y="14" width="168" height="46" rx="12" fill="#1A1B26" stroke="#7AA2F7" stroke-width="2"/>
+    <text x="264" y="43" font-family="monospace" font-size="15" fill="#C0CAF5" text-anchor="middle">check these out!
+      <animate attributeName="opacity" from="0" to="1" dur="0.8s" fill="freeze"/>
+    </text>
+  </g>
+</svg>

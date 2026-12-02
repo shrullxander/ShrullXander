@@ -12,6 +12,10 @@
 
 ## 🎮 What I Build
 
+<p align="center">
+  <img src="stickman-pointing.svg" alt="Stickman pointing at my favourite builds" width="360" />
+</p>
+
 Games and tools anyone can use and play — no install, no gatekeeping. Every repo is updated daily.
 
 | Project | What it is |
@@ -20,27 +24,9 @@ Games and tools anyone can use and play — no install, no gatekeeping. Every re
 | [⬇️ Video Downloader](https://github.com/shrullxander/video-downloader) | Download videos in best / 1080p / 720p / MP3 audio, single or batch. Python + yt-dlp. |
 | [📈 Binance Trading Bot](https://github.com/shrullxander/binance-trading-bot) | Backtest, paper trading, and live modes. EMA + RSI strategy, stop-loss, take-profit, daily loss limits. Live is triple-gated and off by default. |
 | [🛡️ Airdrop Safety Checker](https://github.com/shrullxander/airdrop-safety-checker) | Scores any airdrop link or token contract for scam red flags before you click or connect. |
-| [🔭 Airdrop Potential Tracker](https://github.com/shrullxander/airdrop-potential-tracker) | Checks a wallet's on-chain activity across 18 chains and matches it against projects with airdrop potential. |
 | [🔑 Token Approval Checker](https://github.com/shrullxander/token-approval-checker) | Scans a wallet's token approvals, flags unlimited allowances and risky spenders, with revoke guidance. |
 
-### 🧰 Terminal Tools
-
-12 small offline tools for everyday jobs — no account, no cloud.
-
-| Tool | What it does |
-|---|---|
-| [🔐 Password Generator](https://github.com/shrullxander/password-generator) | Strong passwords and passphrases from the terminal. Secure, offline, no storage. |
-| [🔳 QR Code Generator](https://github.com/shrullxander/qr-code-generator) | QR codes from text, URLs, or Wi-Fi credentials. PNG output, offline. |
-| [📝 JSON Formatter](https://github.com/shrullxander/json-formatter) | Validate, pretty-print, and minify JSON. Fast, offline, pipe-friendly. |
-| [🔄 CSV to JSON Converter](https://github.com/shrullxander/csv-to-json-converter) | CSV ↔ JSON with smart type inference. |
-| [🗂️ File Organizer](https://github.com/shrullxander/file-organizer) | Sorts a messy folder by type. Dry-run by default. |
-| [🔍 Duplicate File Finder](https://github.com/shrullxander/duplicate-file-finder) | Finds duplicate files by content hash. Report-only by default. |
-| [🖼️ Image Resizer](https://github.com/shrullxander/image-resizer) | Resize and compress images in bulk. Aspect ratio preserved. |
-| [📄 PDF Toolkit](https://github.com/shrullxander/pdf-toolkit) | Merge, split, and extract text from PDFs. No cloud, no sign-up. |
-| [📏 Unit Converter](https://github.com/shrullxander/unit-converter) | Length, weight, volume, temperature, time. Offline. |
-| [🔒 Hash Checker](https://github.com/shrullxander/hash-checker) | Check SHA-256, MD5, and SHA-1 hashes and verify them. |
-| [💰 Expense Tracker](https://github.com/shrullxander/expense-tracker) | Track expenses in a local CSV log, monthly summaries by category. |
-| [🍅 Pomodoro Timer](https://github.com/shrullxander/pomodoro-timer) | Simple terminal Pomodoro timer. Focused work sessions and breaks. |
+More tools — all offline, no account, no cloud: [Airdrop Potential Tracker](https://github.com/shrullxander/airdrop-potential-tracker) · [Password Generator](https://github.com/shrullxander/password-generator) · [QR Code Generator](https://github.com/shrullxander/qr-code-generator) · [JSON Formatter](https://github.com/shrullxander/json-formatter) · [CSV to JSON](https://github.com/shrullxander/csv-to-json-converter) · [File Organizer](https://github.com/shrullxander/file-organizer) · [Duplicate Finder](https://github.com/shrullxander/duplicate-file-finder) · [Image Resizer](https://github.com/shrullxander/image-resizer) · [PDF Toolkit](https://github.com/shrullxander/pdf-toolkit) · [Unit Converter](https://github.com/shrullxander/unit-converter) · [Hash Checker](https://github.com/shrullxander/hash-checker) · [Expense Tracker](https://github.com/shrullxander/expense-tracker) · [Pomodoro Timer](https://github.com/shrullxander/pomodoro-timer).
 
 ## 👤 About Me
 
