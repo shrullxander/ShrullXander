@@ -2,12 +2,8 @@
   <title>Emoji that keeps changing</title>
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="2s" repeatCount="indefinite"/>
-    <text x="180" y="112" font-size="96" text-anchor="middle">🗿<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="10s" repeatCount="indefinite"/></text>
     <text x="180" y="112" font-size="96" text-anchor="middle">🎮<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="10s" begin="-2s" repeatCount="indefinite"/></text>
-    <text x="180" y="112" font-size="96" text-anchor="middle">🏆<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="10s" begin="-4s" repeatCount="indefinite"/></text>
-    <text x="180" y="112" font-size="96" text-anchor="middle">✨<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="10s" begin="-6s" repeatCount="indefinite"/></text>
-    <text x="180" y="112" font-size="96" text-anchor="middle">🚀<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="10s" begin="-8s" repeatCount="indefinite"/></text>
-  </g>
+  
   <!-- sparkles -->
   <polygon points="88,22 90,28 96,30 90,32 88,38 86,32 80,30 86,28" fill="#E0AF68">
     <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
