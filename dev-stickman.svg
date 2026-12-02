@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="190" viewBox="0 0 360 190">
+  <title>Pixel stickman coding at his monitor</title>
+  <!-- sparkles -->
+  <polygon points="60,32 62,38 68,40 62,42 60,48 58,42 52,40 58,38" fill="#E0AF68">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="330,36 332,41 337,43 332,45 330,50 328,45 323,43 328,41" fill="#E0AF68">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="1s" repeatCount="indefinite"/>
+  </polygon>
+  <!-- chair -->
+  <rect x="92" y="98" width="6" height="36" fill="#3B4261"/>
+  <rect x="92" y="130" width="46" height="6" fill="#3B4261"/>
+  <rect x="96" y="136" width="5" height="34" fill="#3B4261"/>
+  <rect x="128" y="136" width="5" height="34" fill="#3B4261"/>
+  <!-- table -->
+  <rect x="30" y="128" width="300" height="6" fill="#3B4261"/>
+  <rect x="40" y="134" width="6" height="36" fill="#3B4261"/>
+  <rect x="314" y="134" width="6" height="36" fill="#3B4261"/>
+  <!-- monitor -->
+  <rect x="212" y="62" width="88" height="58" fill="#565F89"/>
+  <rect x="216" y="66" width="80" height="50" fill="#1A1B26"/>
+  <rect x="222" y="74" width="48" height="4" fill="#9ECE6A"/>
+  <rect x="222" y="82" width="60" height="4" fill="#7AA2F7"/>
+  <rect x="226" y="90" width="40" height="4" fill="#E0AF68"/>
+  <rect x="222" y="98" width="52" height="4" fill="#9ECE6A"/>
+  <rect x="278" y="98" width="6" height="5" fill="#C0CAF5">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="250" y="120" width="8" height="8" fill="#565F89"/>
+  <rect x="236" y="126" width="36" height="3" fill="#565F89"/>
+  <!-- keyboard -->
+  <rect x="152" y="121" width="54" height="6" fill="#565F89"/>
+  <rect x="158" y="122" width="42" height="2" fill="#7AA2F7" opacity="0.6"/>
+  <!-- coffee cup -->
+  <rect x="306" y="110" width="12" height="18" fill="#E0AF68"/>
+  <rect x="318" y="114" width="4" height="8" fill="#E0AF68"/>
+  <rect x="309" y="102" width="3" height="6" fill="#C0CAF5">
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="314" y="100" width="3" height="6" fill="#C0CAF5">
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="1.5s" begin="0.75s" repeatCount="indefinite"/>
+  </rect>
+  <!-- stickman -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 1; 0 0" dur="1.2s" repeatCount="indefinite"/>
+    <rect x="110" y="84" width="14" height="14" fill="#C0CAF5"/>
+    <rect x="120" y="89" width="3" height="3" fill="#1A1B26"/>
+  </g>
+  <rect x="115" y="98" width="5" height="32" fill="#C0CAF5"/>
+  <rect x="120" y="104" width="28" height="4" fill="#C0CAF5">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 0" dur="0.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="120" y="112" width="28" height="4" fill="#C0CAF5">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 0" dur="0.5s" begin="0.25s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="120" y="128" width="28" height="5" fill="#C0CAF5"/>
+  <rect x="144" y="133" width="5" height="33" fill="#C0CAF5"/>
+  <rect x="144" y="166" width="12" height="4" fill="#C0CAF5"/>
+</svg>

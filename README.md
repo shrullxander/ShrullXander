@@ -13,7 +13,7 @@
 ## 🎮 What I Build
 
 <p align="center">
-  <img src="emoji-cycle.svg" alt="Emoji that keeps changing" width="360" />
+  <img src="dev-stickman.svg" alt="Pixel stickman coding at his monitor" width="360" />
 </p>
 
 <p align="center">
