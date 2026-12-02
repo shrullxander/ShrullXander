@@ -28,7 +28,6 @@ Games and tools anyone can use and play — no install, no gatekeeping. Every re
 - 🎮 I port games to the web so anyone can play them in a browser.
 - 🛠️ I build practical tools — downloaders, trading bots, web3 safety checkers — and share them openly.
 - ⛓️ Deep in web3: airdrops, on-chain activity, and keeping wallets safe.
-- 🏆 Also competing in AI coding bounties — 57 entries and counting.
 - 🌱 Right now: growing the web-games collection to 100 games, one batch at a time.
 
 ## 💻 Tech Stack
