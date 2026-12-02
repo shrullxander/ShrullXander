@@ -13,7 +13,7 @@
 ## 🎮 What I Build
 
 <p align="center">
-  <img src="moai-pixel.svg" alt="Pixel moai guarding my favourite builds" width="360" />
+  <img src="emoji-cycle.svg" alt="Emoji that keeps changing" width="360" />
 </p>
 
 <p align="center">
