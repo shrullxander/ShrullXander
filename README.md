@@ -26,7 +26,7 @@ Games and tools anyone can use and play — no install, no gatekeeping. Every re
 
 | Project | What it is |
 |---|---|
-| [🕹️ Web Games](https://shrullxander.github.io/web-games/) | 27 free browser games (and counting — on the way to 100). Arcade, gardening, puzzle, racing. [Repo](https://github.com/shrullxander/web-games) |
+| [🕹️ Web Games](https://shrullxander.github.io/web-games/) | 29 free browser games (and counting — on the way to 100). Arcade, gardening, puzzle, racing. [Repo](https://github.com/shrullxander/web-games) |
 | [⬇️ Video Downloader](https://github.com/shrullxander/video-downloader) | Download videos in best / 1080p / 720p / MP3 audio, single or batch. Python + yt-dlp. |
 | [📈 Binance Trading Bot](https://github.com/shrullxander/binance-trading-bot) | Backtest, paper trading, and live modes. EMA + RSI strategy, stop-loss, take-profit, daily loss limits. Live is triple-gated and off by default. |
 | [🛡️ Airdrop Safety Checker](https://github.com/shrullxander/airdrop-safety-checker) | Scores any airdrop link or token contract for scam red flags before you click or connect. |
