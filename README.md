@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="pixel-dragon.svg" width="180" alt="Pixel dragon" />
+  <img src="pixel-dragon.svg" width="100%" alt="Pixel dragon" />
 </div>
+
+<div align="center">
 
 # ShrullXander
 
@@ -8,12 +10,13 @@ I make games and small tools. I build something new every day.
 
 **[▶ Play my games](https://shrullxander.github.io/web-games/)** · [All repositories](https://github.com/shrullxander?tab=repositories) · [X](https://x.com/sahrulpemula)
 
-## What I have built
+<img src="dragon-divider.svg" width="100%" alt="" />
 
-- **47 / 100** free browser games. All live. No install needed.
-- **Ghost Switch** — my game in OpenGame Game Jam #1.
-- **17 tools** I keep updating, one by one.
-- **1 WhatsApp game bot** that runs every day.
+<img src="dragon-stats.svg" width="100%" alt="47 of 100 browser games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1" />
+
+All games are free and live. No install needed.
+
+</div>
 
 ## Featured
 
@@ -22,6 +25,10 @@ I make games and small tools. I build something new every day.
 - **[Video Downloader](https://github.com/shrullxander/video-downloader)** — download videos with one simple command.
 - **Rul Washington** — a WhatsApp game bot with jobs, a market, and a bank.
 - **[Binance Trading Bot](https://github.com/shrullxander/binance-trading-bot)** — test trading ideas safely first. Live trading is off.
+
+<div align="center">
+  <img src="dragon-divider.svg" width="100%" alt="" />
+</div>
 
 ## My repositories
 
@@ -54,6 +61,9 @@ I make games and small tools. I build something new every day.
 
 JavaScript · HTML5 Canvas · Three.js · Node.js · Python · Git
 
----
+<div align="center">
+  <img src="dragon-divider.svg" width="100%" alt="" />
 
 47 games done. 53 to go. Trust the process.
+
+</div>
