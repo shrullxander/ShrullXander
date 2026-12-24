@@ -59,7 +59,12 @@ All games are free and live. No install needed.
 
 ## Tools I use
 
-JavaScript · HTML5 Canvas · Three.js · Node.js · Python · Git
+<div align="center">
+  <img src="dragon-tools.svg" width="100%" alt="JavaScript for game logic, HTML5 Canvas for 2D worlds, Three.js for 3D scenes, Node.js for bots and servers, Python for small tools, Git to ship daily" />
+
+Small stack. Big worlds. Shipped daily.
+
+</div>
 
 <div align="center">
   <img src="dragon-divider.svg" width="100%" alt="" />
