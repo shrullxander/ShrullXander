@@ -1,103 +1,68 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,50:14532d,100:7e22ce&height=190&section=header&text=SHRULLXANDER&fontSize=54&fontColor=dcfce7&fontAlignY=38&desc=indie%20game%20dev%20%C2%B7%20tool%20smith%20%C2%B7%20pixel%20dragon%20keeper&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="ShrullXander" />
-
-<img src="pixel-dragon.svg" width="760" alt="Animated pixel dragon breathing fire under a crescent moon" />
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Simple+%F0%9F%91%8B+welcome+to+my+lair;I+ship+a+new+browser+game+every+day+%F0%9F%8E%AE;44+games+down%2C+56+to+go+%E2%80%94+road+to+100;Free+games+%26+tools+for+everyone%2C+no+gatekeeping;Sometimes+you+learn%2C+sometimes+you+win+%F0%9F%90%89" alt="Typing intro" /></a>
-
-<p>
-  <a href="https://shrullxander.github.io/web-games/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_MY_GAMES-22C55E?style=for-the-badge&logo=gamepad&logoColor=white" alt="Play my games" /></a>
-  <a href="https://github.com/shrullxander?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOS-7e22ce?style=for-the-badge&logo=github&logoColor=white" alt="All repos" /></a>
-  <a href="https://x.com/sahrulpemula"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=shrullxander&style=for-the-badge&color=14532d&label=LAIR+VISITORS" alt="Profile views" />
-</p>
-
-<img src="pixel-divider.svg" width="720" alt="" />
-
+  <img src="pixel-dragon.svg" width="220" alt="Pixel dragon" />
 </div>
 
-## 🐉 The Quest — 100 Browser Games
+# ShrullXander
 
-One premium browser game a day, every game a different core mechanic — rhythm, tower defense, racing, platformer, stealth, deckbuilding… no two alike. Free to play in your browser, no install.
+Indie game developer and tool builder. I ship playable things, in public, every day.
 
-<div align="center">
+**[▶ Play my games](https://shrullxander.github.io/web-games/)** · [All repositories](https://github.com/shrullxander?tab=repositories) · [X](https://x.com/sahrulpemula)
 
-**44 / 100 games shipped** &nbsp;·&nbsp; latest: **Pulsewave DJ** 🎧 (4-lane rhythm) &nbsp;·&nbsp; next: **Crystal Bastion** 🏰 (tower defense)
+## Proof of work
 
-<img src="pixel-progress.svg" width="720" alt="44 of 100 games progress bar" />
-
-[![Play the arcade](https://img.shields.io/badge/%F0%9F%95%B9%EF%B8%8F_shrullxander.github.io%2Fweb--games-052e16?style=for-the-badge)](https://shrullxander.github.io/web-games/)
-
-</div>
-
-## ⚔️ Featured Builds
-
-| | Project | What it is |
-|---|---|---|
-| 🕹️ | **[Web Games Arcade](https://shrullxander.github.io/web-games/)** | 44 free browser games and counting — arcade, puzzle, racing, rhythm, gardening. [Repo](https://github.com/shrullxander/web-games) |
-| 👻 | **Ghost Switch** | Precision platformer: leave a ghost echo of yourself holding the switch, then walk through the door it opens. 17 levels, 51 stars. OpenGame Game Jam #1 entry. |
-| 🌃 | **Neon Drift Arena** | 3D open-world neon-city racer — drift combos, garage, upgrades, liveries, police pursuits, original G-funk radio. OpenGame Game Jam #1 entry. |
-| ❄️ | **SNOW SLAP: Winter Chaos** | 16-player slap battle royale on a snow island — slap rivals into the abyss, dodge the Giant Snowball. |
-| ⬇️ | **[Video Downloader](https://github.com/shrullxander/video-downloader)** | Python + yt-dlp downloader: best/1080p/720p/MP3, playlists, subtitles, SponsorBlock, retries. New feature + fix every day. |
-| 🤖 | **Rul Washington** | WhatsApp game bot with its own $WSN token economy — jobs, market, gacha, lottery, bank. |
-| 📈 | **[Binance Trading Bot](https://github.com/shrullxander/binance-trading-bot)** | Backtest / paper / live modes, EMA + RSI, stop-loss & daily limits. Live trading triple-gated, off by default. |
-
-<div align="center"><img src="pixel-divider.svg" width="720" alt="" /></div>
-
-## 🛠️ The Toolbox — 15 Public Tools
-
-Small, sharp, offline-first tools. One feature + one fix per tool, rotating daily. No accounts, no cloud, no nonsense.
-
-| 🛡️ Web3 safety | 🔧 Everyday utilities |
+| | |
 |---|---|
-| [Airdrop Safety Checker](https://github.com/shrullxander/airdrop-safety-checker) — scam red-flag scoring for links & contracts | [Password Generator](https://github.com/shrullxander/password-generator) · [QR Code Generator](https://github.com/shrullxander/qr-code-generator) |
-| [Token Approval Checker](https://github.com/shrullxander/token-approval-checker) — flag unlimited allowances, revoke guidance | [JSON Formatter](https://github.com/shrullxander/json-formatter) · [CSV to JSON](https://github.com/shrullxander/csv-to-json-converter) |
-| [Airdrop Potential Tracker](https://github.com/shrullxander/airdrop-potential-tracker) — track free testnet/airdrop potential | [File Organizer](https://github.com/shrullxander/file-organizer) · [Duplicate Finder](https://github.com/shrullxander/duplicate-file-finder) |
-| | [Image Resizer](https://github.com/shrullxander/image-resizer) · [PDF Toolkit](https://github.com/shrullxander/pdf-toolkit) |
-| | [Unit Converter](https://github.com/shrullxander/unit-converter) · [Hash Checker](https://github.com/shrullxander/hash-checker) |
+| **47 / 100** | Browser games built toward a 100-game challenge — one new game a day, each with a different core mechanic (rhythm, tower defense, racing, platformer, stealth, deckbuilding). All 47 live in the arcade. |
+| **2** | Games entered in OpenGame Game Jam #1 ($100k pool), both published and live. |
+| **17** | Tools maintained, each getting one feature + one fix on rotation. |
+| **1** | WhatsApp game bot running daily with its own token economy. |
 
-<div align="center"><img src="pixel-divider.svg" width="720" alt="" /></div>
+## Featured
 
-## 🧑‍💻 About the Dragon Keeper
+- **[Web Games Arcade](https://shrullxander.github.io/web-games/)** — 47 free browser games, no install. Latest: Skybound Relic, a wall-jump action platformer. [Repo](https://github.com/shrullxander/web-games)
+- **[Ghost Switch](https://opengame.io/g/via2ytc8dq)** — precision platformer. Leave a ghost echo of yourself holding the switch, then walk through the door it opens. 17 levels, 51 stars. OpenGame Game Jam #1, Platformer track.
+- **[Neon Drift Arena](https://opengame.io/g/ev5qda9utk)** — 3D open-world neon-city racer: drift combos, garage and upgrades, liveries, police pursuits, original soundtrack. OpenGame Game Jam #1, Racing track.
+- **SNOW SLAP: Winter Chaos** — 16-player slap battle royale on a snow island: slap rivals into the abyss, dodge the Giant Snowball. Built for the RUN Snow Surprise jam, publish pending.
+- **VOIDSTRIKE** — 1v1 fighting game, 3 fighters, 3 arenas, best-of-3, keyboard / touch / gamepad. Built for Forbidden Finds Jam #1, submitting January 2027.
+- **[Video Downloader](https://github.com/shrullxander/video-downloader)** — Python + yt-dlp: quality selection, playlists, subtitles, SponsorBlock, retries. One feature + one fix shipped daily.
+- **Rul Washington** — WhatsApp game bot with a $WSN token economy: jobs, market, gacha, lottery, bank, staking.
+- **[Binance Trading Bot](https://github.com/shrullxander/binance-trading-bot)** — backtest / paper / live modes with risk limits. Live trading is triple-gated and off by default.
 
-- 🎮 Indie game dev building in public — browser games, game jams, and a WhatsApp bot economy.
-- 🛠️ Tool smith: if a task is annoying twice, it becomes a repo.
-- ⛓️ Deep in web3, allergic to scams — read-only tools, never your keys or seed phrase.
-- 🎬 Also making *Kocak Tiap Hari*, a daily Sundanese cartoon sketch series.
-- 🌱 Current grind: 44 → 100 games, one day at a time. Trust the process.
+## Repositories
 
-## 💻 Tech Stack
+Every repo below is maintained on rotation — one new feature and one fix per turn, tested before it ships.
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Solana" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+**Games & media**
 
-<div align="center"><img src="pixel-divider.svg" width="720" alt="" /></div>
+- [web-games](https://github.com/shrullxander/web-games) — the 100-game challenge itself: one standalone HTML5 game a day, from rhythm and tower defense to stealth and deckbuilding, all playable from a single launcher.
+- [video-downloader](https://github.com/shrullxander/video-downloader) — grab video or audio at the quality you actually want, with playlists, subtitles, SponsorBlock segments, and automatic retries when a connection drops.
 
-## 📊 Dragon Stats
+**Web3 safety** *(read-only, always)*
 
-<div align="center">
+- [airdrop-safety-checker](https://github.com/shrullxander/airdrop-safety-checker) — paste a suspicious airdrop link or contract and get a red-flag score before you connect a wallet to it.
+- [token-approval-checker](https://github.com/shrullxander/token-approval-checker) — finds the unlimited token allowances you forgot you granted, and tells you which ones are worth revoking.
+- [airdrop-potential-tracker](https://github.com/shrullxander/airdrop-potential-tracker) — keeps a running list of free testnets and airdrop programs, with statuses refreshed as projects launch or die.
+- [binance-trading-bot](https://github.com/shrullxander/binance-trading-bot) — EMA + RSI strategies you can backtest on real klines and paper-trade first; live mode stays triple-gated and off.
 
-<img src="https://github-readme-stats.vercel.app/api?username=shrullxander&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=4ade80&icon_color=a855f7" width="420" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrullxander&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=4ade80&hide=html,css" width="330" alt="Top languages" />
+**Everyday utilities** *(offline, no accounts)*
 
-<img src="https://streak-stats.demolab.com?user=shrullxander&theme=tokyonight&hide_border=true&background=0b1020&ring=22c55e&fire=f59e0b&currStreakLabel=4ade80" width="560" alt="Contribution streak" />
+- [password-generator](https://github.com/shrullxander/password-generator) — strong passwords with exact entropy math, including pronounceable ones you can actually type.
+- [qr-code-generator](https://github.com/shrullxander/qr-code-generator) — QR codes for links, Wi-Fi, contacts, phone numbers, and WhatsApp chats, straight from the terminal.
+- [json-formatter](https://github.com/shrullxander/json-formatter) — pretty-print, minify, and query JSON by path without pasting your data into some random website.
+- [csv-to-json-converter](https://github.com/shrullxander/csv-to-json-converter) — turns messy spreadsheets into clean JSON, with pivot and unpivot for reshaping tables.
+- [file-organizer](https://github.com/shrullxander/file-organizer) — sorts a chaotic downloads folder by type, date, or permission, and can watch it continuously.
+- [duplicate-file-finder](https://github.com/shrullxander/duplicate-file-finder) — hunts identical files by content hash, not filename, and keeps the copy you choose.
+- [image-resizer](https://github.com/shrullxander/image-resizer) — batch resize and recolor images, saturation and hue included, without mangling transparent pixels.
+- [pdf-toolkit](https://github.com/shrullxander/pdf-toolkit) — merge, split, and insert pages into PDFs locally, so documents never leave your machine.
+- [unit-converter](https://github.com/shrullxander/unit-converter) — length to volume flow to temperature, with the odd aliases people actually type.
+- [hash-checker](https://github.com/shrullxander/hash-checker) — verify downloads against their published hashes, or check a whole manifest of files at once.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shrullxander&bg_color=0b1020&color=4ade80&line=a855f7&point=f59e0b&area=true&hide_border=true" width="760" alt="Contribution activity graph" />
+## Stack
 
-<img src="pixel-divider.svg" width="720" alt="" />
+JavaScript · TypeScript · HTML5 Canvas · Three.js · Node.js · Python · Git
 
-**⭐ Star a repo if it made you smile — the dragon notices. 🐉**
+## How I work
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7e22ce,50:14532d,100:052e16&height=110&section=footer" width="100%" alt="" />
-
-</div>
+- Ship daily, fix in the open. Every tool gets a feature and a fix; every game gets playtested before it counts.
+- Read-only by default in anything touching wallets — never your keys, never your seed phrase.
+- Trust the process: 47 down, 53 to go.
