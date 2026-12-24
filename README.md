@@ -34,28 +34,28 @@ All games are free and live. No install needed.
 
 **Games**
 
-- [web-games](https://github.com/shrullxander/web-games) — my 100-game challenge, one new game a day.
-- [video-downloader](https://github.com/shrullxander/video-downloader) — save video or audio from a link.
+- [web-games](https://github.com/shrullxander/web-games) — 47 little worlds in one browser tab. A new game lands every day.
+- [video-downloader](https://github.com/shrullxander/video-downloader) — paste a link, pick the quality, keep the video. Playlists and subtitles too.
 
 **Crypto safety** — read-only. Never your keys.
 
-- [airdrop-safety-checker](https://github.com/shrullxander/airdrop-safety-checker) — check if an airdrop link looks like a scam.
-- [token-approval-checker](https://github.com/shrullxander/token-approval-checker) — find risky token permissions in a wallet.
-- [airdrop-potential-tracker](https://github.com/shrullxander/airdrop-potential-tracker) — a simple list of airdrop programs to watch.
-- [binance-trading-bot](https://github.com/shrullxander/binance-trading-bot) — backtest first, trade later.
+- [airdrop-safety-checker](https://github.com/shrullxander/airdrop-safety-checker) — spot the fake airdrop before your wallet does.
+- [token-approval-checker](https://github.com/shrullxander/token-approval-checker) — old approvals are open doors. Find the unlimited ones.
+- [airdrop-potential-tracker](https://github.com/shrullxander/airdrop-potential-tracker) — watch free programs early, before the crowd shows up.
+- [binance-trading-bot](https://github.com/shrullxander/binance-trading-bot) — backtest bold ideas, paper-trade first. Live stays locked.
 
 **Everyday tools** — work offline, no account.
 
-- [password-generator](https://github.com/shrullxander/password-generator) — make strong passwords.
-- [qr-code-generator](https://github.com/shrullxander/qr-code-generator) — make QR codes from text or links.
-- [json-formatter](https://github.com/shrullxander/json-formatter) — make JSON easy to read.
-- [csv-to-json-converter](https://github.com/shrullxander/csv-to-json-converter) — turn spreadsheets into JSON.
-- [file-organizer](https://github.com/shrullxander/file-organizer) — sort messy folders for you.
-- [duplicate-file-finder](https://github.com/shrullxander/duplicate-file-finder) — find copies of the same file.
-- [image-resizer](https://github.com/shrullxander/image-resizer) — resize many images at once.
-- [pdf-toolkit](https://github.com/shrullxander/pdf-toolkit) — merge and split PDF files.
-- [unit-converter](https://github.com/shrullxander/unit-converter) — convert length, weight, and more.
-- [hash-checker](https://github.com/shrullxander/hash-checker) — check if a file is real and unchanged.
+- [password-generator](https://github.com/shrullxander/password-generator) — real entropy math, zero "Password123" energy.
+- [qr-code-generator](https://github.com/shrullxander/qr-code-generator) — links, Wi-Fi, WhatsApp chats — turned into scannable squares.
+- [json-formatter](https://github.com/shrullxander/json-formatter) — tame messy JSON. Query it, diff it, redact the secrets.
+- [csv-to-json-converter](https://github.com/shrullxander/csv-to-json-converter) — spreadsheet in, clean JSON out. Pivot if you must.
+- [file-organizer](https://github.com/shrullxander/file-organizer) — chaos folder in, sorted shelves out. Dry-run first, always.
+- [duplicate-file-finder](https://github.com/shrullxander/duplicate-file-finder) — same file, five names? Caught by content, not filename.
+- [image-resizer](https://github.com/shrullxander/image-resizer) — resize a whole batch without opening an editor 100 times.
+- [pdf-toolkit](https://github.com/shrullxander/pdf-toolkit) — merge, split, pull pages. Your docs never leave your machine.
+- [unit-converter](https://github.com/shrullxander/unit-converter) — miles, kilos, weird aliases — converted before you blink.
+- [hash-checker](https://github.com/shrullxander/hash-checker) — one flipped byte? The hash will snitch.
 
 ## Tools I use
 
