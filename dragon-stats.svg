@@ -1,3 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 120" width="850" height="120" role="img" aria-label="47 of 100 browser games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1">
-<rect x="10" y="10" width="190" height="100" rx="14" fill="#0f172a"/><rect x="24" y="22" width="9" height="9" fill="#22c55e"/><rect x="38" y="22" width="9" height="9" fill="#22c55e"/><rect x="52" y="22" width="9" height="9" fill="#22c55e"/><rect x="66" y="22" width="9" height="9" fill="#22c55e"/><rect x="80" y="22" width="9" height="9" fill="#22c55e"/><rect x="94" y="22" width="9" height="9" fill="#22c55e"/><rect x="108" y="22" width="9" height="9" fill="#22c55e"/><rect x="122" y="22" width="9" height="9" fill="#22c55e"/><rect x="136" y="22" width="9" height="9" fill="#22c55e"/><rect x="150" y="22" width="9" height="9" fill="#22c55e"/><rect x="164" y="22" width="9" height="9" fill="#22c55e"/><rect x="178" y="22" width="9" height="9" fill="#22c55e"/><text x="105" y="72" text-anchor="middle" font-family="monospace" font-size="23" font-weight="bold" fill="#ffffff">47 / 100</text><text x="105" y="96" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">browser games</text><rect x="220" y="10" width="190" height="100" rx="14" fill="#0f172a"/><rect x="234" y="22" width="9" height="9" fill="#a855f7"/><rect x="248" y="22" width="9" height="9" fill="#a855f7"/><rect x="262" y="22" width="9" height="9" fill="#a855f7"/><rect x="276" y="22" width="9" height="9" fill="#a855f7"/><rect x="290" y="22" width="9" height="9" fill="#a855f7"/><rect x="304" y="22" width="9" height="9" fill="#a855f7"/><rect x="318" y="22" width="9" height="9" fill="#a855f7"/><rect x="332" y="22" width="9" height="9" fill="#a855f7"/><rect x="346" y="22" width="9" height="9" fill="#a855f7"/><rect x="360" y="22" width="9" height="9" fill="#a855f7"/><rect x="374" y="22" width="9" height="9" fill="#a855f7"/><rect x="388" y="22" width="9" height="9" fill="#a855f7"/><text x="315" y="72" text-anchor="middle" font-family="monospace" font-size="30" font-weight="bold" fill="#ffffff">17</text><text x="315" y="96" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">tools</text><rect x="430" y="10" width="190" height="100" rx="14" fill="#0f172a"/><rect x="444" y="22" width="9" height="9" fill="#14b8a6"/><rect x="458" y="22" width="9" height="9" fill="#14b8a6"/><rect x="472" y="22" width="9" height="9" fill="#14b8a6"/><rect x="486" y="22" width="9" height="9" fill="#14b8a6"/><rect x="500" y="22" width="9" height="9" fill="#14b8a6"/><rect x="514" y="22" width="9" height="9" fill="#14b8a6"/><rect x="528" y="22" width="9" height="9" fill="#14b8a6"/><rect x="542" y="22" width="9" height="9" fill="#14b8a6"/><rect x="556" y="22" width="9" height="9" fill="#14b8a6"/><rect x="570" y="22" width="9" height="9" fill="#14b8a6"/><rect x="584" y="22" width="9" height="9" fill="#14b8a6"/><rect x="598" y="22" width="9" height="9" fill="#14b8a6"/><text x="525" y="72" text-anchor="middle" font-family="monospace" font-size="30" font-weight="bold" fill="#ffffff">1</text><text x="525" y="96" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">WhatsApp bot</text><rect x="640" y="10" width="190" height="100" rx="14" fill="#0f172a"/><rect x="654" y="22" width="9" height="9" fill="#f59e0b"/><rect x="668" y="22" width="9" height="9" fill="#f59e0b"/><rect x="682" y="22" width="9" height="9" fill="#f59e0b"/><rect x="696" y="22" width="9" height="9" fill="#f59e0b"/><rect x="710" y="22" width="9" height="9" fill="#f59e0b"/><rect x="724" y="22" width="9" height="9" fill="#f59e0b"/><rect x="738" y="22" width="9" height="9" fill="#f59e0b"/><rect x="752" y="22" width="9" height="9" fill="#f59e0b"/><rect x="766" y="22" width="9" height="9" fill="#f59e0b"/><rect x="780" y="22" width="9" height="9" fill="#f59e0b"/><rect x="794" y="22" width="9" height="9" fill="#f59e0b"/><rect x="808" y="22" width="9" height="9" fill="#f59e0b"/><text x="735" y="72" text-anchor="middle" font-family="monospace" font-size="23" font-weight="bold" fill="#ffffff">Ghost Switch</text><text x="735" y="96" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">OpenGame Jam #1</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" width="850" height="250" role="img" aria-label="Animated stats: 47 of 100 browser games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers">
+<style>
+.dot{animation:wave 1.6s ease-in-out infinite}
+@keyframes wave{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(-4px);opacity:1}}
+.num{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.star{animation:tw 2.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.ghost{animation:floaty 2.8s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.shine{animation:shine 2.6s linear infinite}
+@keyframes shine{from{transform:translateX(-90px)}to{transform:translateX(460px)}}
+</style>
+<rect x="10" y="10" width="190" height="100" rx="14" fill="#0f172a" stroke="#22c55e" stroke-opacity=".45"/>
+<rect class="dot" style="animation-delay:0.00s" x="24" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.12s" x="38" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.24s" x="52" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.36s" x="66" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.48s" x="80" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.60s" x="94" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.72s" x="108" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.84s" x="122" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:0.96s" x="136" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:1.08s" x="150" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:1.20s" x="164" y="24" width="9" height="9" fill="#22c55e"/>
+<rect class="dot" style="animation-delay:1.32s" x="178" y="24" width="9" height="9" fill="#22c55e"/>
+<g class="num" style="animation-delay:0.0s"><text x="105" y="74" text-anchor="middle" font-family="monospace" font-size="23" font-weight="bold" fill="#ffffff">47 / 100</text></g>
+<text x="105" y="97" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">browser games</text>
+<rect x="220" y="10" width="190" height="100" rx="14" fill="#0f172a" stroke="#a855f7" stroke-opacity=".45"/>
+<rect class="dot" style="animation-delay:0.30s" x="234" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:0.42s" x="248" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:0.54s" x="262" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:0.66s" x="276" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:0.78s" x="290" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:0.90s" x="304" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:1.02s" x="318" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:1.14s" x="332" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:1.26s" x="346" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:1.38s" x="360" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:1.50s" x="374" y="24" width="9" height="9" fill="#a855f7"/>
+<rect class="dot" style="animation-delay:1.62s" x="388" y="24" width="9" height="9" fill="#a855f7"/>
+<g class="num" style="animation-delay:0.35s"><text x="315" y="74" text-anchor="middle" font-family="monospace" font-size="30" font-weight="bold" fill="#ffffff">17</text></g>
+<text x="315" y="97" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">tools</text>
+<rect x="430" y="10" width="190" height="100" rx="14" fill="#0f172a" stroke="#14b8a6" stroke-opacity=".45"/>
+<rect class="dot" style="animation-delay:0.60s" x="444" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:0.72s" x="458" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:0.84s" x="472" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:0.96s" x="486" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.08s" x="500" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.20s" x="514" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.32s" x="528" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.44s" x="542" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.56s" x="556" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.68s" x="570" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.80s" x="584" y="24" width="9" height="9" fill="#14b8a6"/>
+<rect class="dot" style="animation-delay:1.92s" x="598" y="24" width="9" height="9" fill="#14b8a6"/>
+<g class="num" style="animation-delay:0.7s"><text x="525" y="74" text-anchor="middle" font-family="monospace" font-size="30" font-weight="bold" fill="#ffffff">1</text></g>
+<text x="525" y="97" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">WhatsApp bot</text>
+<rect x="640" y="10" width="190" height="100" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-opacity=".45"/>
+<rect class="dot" style="animation-delay:0.90s" x="654" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.02s" x="668" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.14s" x="682" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.26s" x="696" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.38s" x="710" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.50s" x="724" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.62s" x="738" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.74s" x="752" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.86s" x="766" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:1.98s" x="780" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:2.10s" x="794" y="24" width="9" height="9" fill="#f59e0b"/>
+<rect class="dot" style="animation-delay:2.22s" x="808" y="24" width="9" height="9" fill="#f59e0b"/>
+<g class="num" style="animation-delay:1.0499999999999998s"><text x="735" y="74" text-anchor="middle" font-family="monospace" font-size="23" font-weight="bold" fill="#ffffff">Ghost Switch</text></g>
+<text x="735" y="97" text-anchor="middle" font-family="monospace" font-size="15" fill="#cbd5e1">OpenGame Jam #1</text>
+<g class="ghost"><rect x="812" y="38" width="18" height="16" rx="7" fill="#ffffff"/><rect x="817" y="44" width="3" height="4" fill="#0f172a"/><rect x="824" y="44" width="3" height="4" fill="#0f172a"/><rect x="812" y="52" width="4" height="5" fill="#ffffff"/><rect x="819" y="52" width="4" height="5" fill="#ffffff"/><rect x="826" y="52" width="4" height="5" fill="#ffffff"/></g>
+<rect x="10" y="124" width="830" height="62" rx="14" fill="#0f172a" stroke="#22c55e" stroke-opacity=".45"/>
+<text x="30" y="148" font-family="monospace" font-size="15" fill="#cbd5e1">100-game challenge</text>
+<text x="820" y="148" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#4ade80">47%</text>
+<rect x="30" y="158" width="790" height="14" rx="7" fill="#1e293b"/>
+<clipPath id="barclip"><rect x="30" y="158" width="371" height="14" rx="7"/></clipPath>
+<rect x="30" y="158" height="14" rx="7" fill="#22c55e"><animate attributeName="width" values="0;371;371" keyTimes="0;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
+<g clip-path="url(#barclip)"><rect class="shine" x="30" y="158" width="46" height="14" fill="#bbf7d0" opacity=".55"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;371 0;371 0" keyTimes="0;0.45;1" dur="3.2s" repeatCount="indefinite"/><rect x="22" y="150" width="16" height="12" fill="#22c55e"/><rect x="34" y="154" width="8" height="6" fill="#16a34a"/><rect x="27" y="154" width="3" height="3" fill="#0f172a"/><rect x="24" y="144" width="4" height="7" fill="#f59e0b"/><rect x="31" y="144" width="4" height="7" fill="#a855f7"/></g>
+<rect x="10" y="198" width="830" height="42" rx="14" fill="#0f172a" stroke="#a855f7" stroke-opacity=".45"/>
+<rect class="star" style="animation-delay:0.0s" x="40" y="212" width="5" height="5" fill="#facc15"/>
+<rect class="star" style="animation-delay:0.4s" x="300" y="226" width="5" height="5" fill="#4ade80"/>
+<rect class="star" style="animation-delay:0.8s" x="560" y="210" width="5" height="5" fill="#c084fc"/>
+<rect class="star" style="animation-delay:1.2000000000000002s" x="800" y="224" width="5" height="5" fill="#facc15"/>
+<rect class="star" style="animation-delay:1.6s" x="180" y="228" width="5" height="5" fill="#7dd3fc"/>
+<rect class="star" style="animation-delay:2.0s" x="680" y="228" width="5" height="5" fill="#4ade80"/>
+<text x="425" y="225" text-anchor="middle" font-family="monospace" font-size="16" fill="#e2e8f0">GitHub: <tspan font-weight="bold" fill="#ffffff">19</tspan> public repos · <tspan font-weight="bold" fill="#ffffff">2</tspan> followers · building every day</text>
 </svg>

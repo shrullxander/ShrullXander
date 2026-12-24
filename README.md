@@ -12,7 +12,7 @@ I make games and small tools. I build something new every day.
 
 <img src="dragon-divider.svg" width="100%" alt="" />
 
-<img src="dragon-stats.svg" width="100%" alt="47 of 100 browser games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1" />
+<img src="dragon-stats.svg" width="100%" alt="Animated stats: 47 of 100 browser games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers" />
 
 All games are free and live. No install needed.
 
