@@ -21,9 +21,6 @@ Indie game developer and tool builder. I ship playable things, in public, every 
 
 - **[Web Games Arcade](https://shrullxander.github.io/web-games/)** — 47 free browser games, no install. Latest: Skybound Relic, a wall-jump action platformer. [Repo](https://github.com/shrullxander/web-games)
 - **[Ghost Switch](https://opengame.io/g/via2ytc8dq)** — precision platformer. Leave a ghost echo of yourself holding the switch, then walk through the door it opens. 17 levels, 51 stars. OpenGame Game Jam #1, Platformer track.
-- **[Neon Drift Arena](https://opengame.io/g/ev5qda9utk)** — 3D open-world neon-city racer: drift combos, garage and upgrades, liveries, police pursuits, original soundtrack. OpenGame Game Jam #1, Racing track.
-- **SNOW SLAP: Winter Chaos** — 16-player slap battle royale on a snow island: slap rivals into the abyss, dodge the Giant Snowball. Built for the RUN Snow Surprise jam, publish pending.
-- **VOIDSTRIKE** — 1v1 fighting game, 3 fighters, 3 arenas, best-of-3, keyboard / touch / gamepad. Built for Forbidden Finds Jam #1, submitting January 2027.
 - **[Video Downloader](https://github.com/shrullxander/video-downloader)** — Python + yt-dlp: quality selection, playlists, subtitles, SponsorBlock, retries. One feature + one fix shipped daily.
 - **Rul Washington** — WhatsApp game bot with a $WSN token economy: jobs, market, gacha, lottery, bank, staking.
 - **[Binance Trading Bot](https://github.com/shrullxander/binance-trading-bot)** — backtest / paper / live modes with risk limits. Live trading is triple-gated and off by default.
