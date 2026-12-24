@@ -12,7 +12,7 @@ I make games and small tools. I build something new every day.
 
 <img src="dragon-divider.svg" width="100%" alt="" />
 
-<img src="dragon-stats.svg" width="100%" alt="Animated stats: 47 of 100 browser games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers" />
+<img src="dragon-stats.svg" width="100%" alt="Animated stats: 5 of 100 PS2 games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers" />
 
 All games are free and live. No install needed.
 
@@ -20,7 +20,7 @@ All games are free and live. No install needed.
 
 ## Featured
 
-- **[Web Games Arcade](https://shrullxander.github.io/web-games/)** — 47 free games you can play in your browser. [Repo](https://github.com/shrullxander/web-games)
+- **[PS2 Arcade](https://shrullxander.github.io/web-games/)** — 5 PS2-class 3D games you can play in your browser, led by the Colosseum Clash fighting arena. [Repo](https://github.com/shrullxander/web-games)
 - **[Ghost Switch](https://opengame.io/g/via2ytc8dq)** — leave a ghost to hold the switch, then walk through the door. 17 levels.
 - **[Video Downloader](https://github.com/shrullxander/video-downloader)** — download videos with one simple command.
 - **Rul Washington** — a WhatsApp game bot with jobs, a market, and a bank.
@@ -34,7 +34,7 @@ All games are free and live. No install needed.
 
 **Games**
 
-- [web-games](https://github.com/shrullxander/web-games) — 47 little worlds in one browser tab. A new game lands every day.
+- [web-games](https://github.com/shrullxander/web-games) — PS2 Arcade: 5 full 3D worlds in one browser tab, on the road to 100.
 - [video-downloader](https://github.com/shrullxander/video-downloader) — paste a link, pick the quality, keep the video. Playlists and subtitles too.
 
 **Crypto safety** — read-only. Never your keys.
@@ -69,6 +69,6 @@ Small stack. Big worlds. Shipped daily.
 <div align="center">
   <img src="dragon-divider.svg" width="100%" alt="" />
 
-47 games done. 53 to go. Trust the process.
+5 PS2 games done. 95 to go. Trust the process.
 
 </div>
