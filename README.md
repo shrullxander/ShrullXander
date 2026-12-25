@@ -12,7 +12,7 @@ I make games and small tools. I build something new every day.
 
 <img src="dragon-divider.svg" width="100%" alt="" />
 
-<img src="dragon-stats.svg" width="100%" alt="Animated stats: POP! ARCADE game portal, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers" />
+<img src="dragon-stats-portal.svg" width="100%" alt="Animated stats: POP! ARCADE game portal, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers" />
 
 POP! ARCADE is my own browser game portal — pick a genre and press play.
 
