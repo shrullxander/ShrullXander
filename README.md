@@ -12,15 +12,15 @@ I make games and small tools. I build something new every day.
 
 <img src="dragon-divider.svg" width="100%" alt="" />
 
-<img src="dragon-stats.svg" width="100%" alt="Animated stats: 5 of 100 arcade games, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers" />
+<img src="dragon-stats.svg" width="100%" alt="Animated stats: POP! ARCADE game portal, 17 tools, 1 WhatsApp bot, Ghost Switch in OpenGame Jam 1, 19 public repos, 2 followers" />
 
-All games are free and live. No install needed.
+POP! ARCADE is my own browser game portal — pick a genre and press play.
 
 </div>
 
 ## Featured
 
-- **[Pop Arcade](https://shrullxander.github.io/web-games/)** — 5 full-3D games you can play in your browser, led by the Colosseum Clash fighting arena. [Repo](https://github.com/shrullxander/web-games)
+- **[POP! ARCADE](https://shrullxander.github.io/web-games/)** — my browser game portal: fighting, racing, platforming, adventure, soccer, shooting and stealth, led by the Colosseum Clash arena. [Repo](https://github.com/shrullxander/web-games)
 - **[Ghost Switch](https://opengame.io/g/via2ytc8dq)** — leave a ghost to hold the switch, then walk through the door. 17 levels.
 - **[Video Downloader](https://github.com/shrullxander/video-downloader)** — download videos with one simple command.
 - **Rul Washington** — a WhatsApp game bot with jobs, a market, and a bank.
@@ -34,7 +34,7 @@ All games are free and live. No install needed.
 
 **Games**
 
-- [web-games](https://github.com/shrullxander/web-games) — Pop Arcade: 5 full 3D worlds in one browser tab, on the road to 100.
+- [web-games](https://github.com/shrullxander/web-games) — POP! ARCADE, the game portal behind the Play button above.
 - [video-downloader](https://github.com/shrullxander/video-downloader) — paste a link, pick the quality, keep the video. Playlists and subtitles too.
 
 **Crypto safety** — read-only. Never your keys.
@@ -69,6 +69,6 @@ Small stack. Big worlds. Shipped daily.
 <div align="center">
   <img src="dragon-divider.svg" width="100%" alt="" />
 
-5 games done. 95 to go. Trust the process.
+New games land on the portal as they are finished. Trust the process.
 
 </div>
